@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2 class="title">Pomodoro Timer ⏱️</h2>
+        <div class="options">
+            <button class="pomodoro" id="btn" onclick="setMode('pomodoro')">Pomodoro</button>
+            <button class="shortbreak" id="btn" onclick="setMode('short')">Short Break</button>
+            <button class="longbreak" id="btn" onclick="setMode('long')">Long Break</button>
+        </div>
+        <div class="progress-bar-outer">
+            <div class="prograss-bar-inner">
+                <h3 class="value">25:00</h3>
+            </div>
+        </div>
+        <div class="control">
+            <button class="start" id="btnn" >Start</button>
+            <button class="stop" id="btnn" >Stop</button>
+            <button class="reset" id="btnn">Reset</button>
+        </div>
+    </div>
+    <audio id="tick-sound" src="ticks.mp3" loop></audio>
+    <audio id="done-sound" src="done.mp3.mp3"></audio>
+    <script src="style.js"></script>
+</body>
+</html>
